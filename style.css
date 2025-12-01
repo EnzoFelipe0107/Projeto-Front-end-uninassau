@@ -1,0 +1,136 @@
+/* Variáveis CSS para Cores e Fontes */
+:root {
+    --cor-principal: #0056b3; /* Azul escuro */
+    --cor-secundaria: #f4f4f4; /* Cinza claro */
+    --cor-botoes: #28a745; /* Verde para ação */
+    --cor-erro: #dc3545; /* Vermelho para erro/excluir */
+    --fonte-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    font-family: var(--fonte-principal);
+    margin: 0;
+    padding: 0;
+    background-color: var(--cor-secundaria);
+    color: #333;
+}
+
+header {
+    background-color: var(--cor-principal);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* --- Estilo de Formulário --- */
+#form-patrocinio {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+#form-patrocinio > div:nth-child(3),
+#form-patrocinio > div:nth-child(4) {
+    grid-column: span 2; /* Condições e Resultados ocupam a largura total */
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Garante que padding não aumente o tamanho total */
+    margin-bottom: 15px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+button[type="submit"] {
+    grid-column: span 2;
+    background-color: var(--cor-botoes);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: #1e7e34;
+}
+
+/* --- Estilo de Tabela --- */
+#listagem {
+    margin-top: 40px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    overflow-x: auto; /* Para garantir responsividade em telas pequenas */
+}
+
+#tabela-patrocinios {
+    width: 100%;
+    border-collapse: collapse; /* Bordas únicas */
+    margin-top: 20px;
+}
+
+#tabela-patrocinios th,
+#tabela-patrocinios td {
+    border: 1px solid #ddd;
+    padding: 12px 8px;
+    text-align: left;
+}
+
+#tabela-patrocinios th {
+    background-color: #e9ecef;
+    font-weight: bold;
+}
+
+/* Botão de Ação na Tabela */
+.btn-excluir {
+    background-color: var(--cor-erro);
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-excluir:hover {
+    background-color: #bd2130;
+}
+
+/* Estilo de rodapé */
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    color: #666;
+    font-size: 0.9em;
+    border-top: 1px solid #ccc;
+}
